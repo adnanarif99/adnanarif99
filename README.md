@@ -12,12 +12,12 @@ My field is **semantic communication**: sending the meaning of a message rather 
 
 A neural network that learns to move a six-joint PUMA 560 robot arm. On this path the network alone drifts by about 13 mm on average. Two steps of a numerical solver, started from its answer, bring that below 0.001 mm.
 
-<a href="https://github.com/adnanarif99/neuroik-puma560"><picture>
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/neuroik-dark.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/neuroik-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/neuroik-dark.webp">
   <img src="assets/neuroik-light.webp" width="100%" alt="Two robot arms tracing a figure-eight. The network alone drifts off the dashed path; the network plus solver stays on it.">
-</picture></a>
+</picture>
 
 Tested in Python, cross-checked in MATLAB, and run in ROS 2 and Gazebo.
 
