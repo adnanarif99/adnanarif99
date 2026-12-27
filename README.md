@@ -1,18 +1,28 @@
-# Adnan Arif
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Adnan Arif. I study how meaning survives a noisy channel.">
+</picture>
 
-**Assistant Professor**, Department of Engineering and Technology (AI), University of Science and Technology Meghalaya
-
+**Assistant Professor**, Department of Engineering and Technology (AI), University of Science and Technology Meghalaya<br>
 **PhD Scholar**, Department of Computer Science and Engineering, DUIET, Dibrugarh University
 
-I study **semantic communication**: sending the meaning of a message rather than its exact bits, and keeping that meaning intact over noisy, shared and insecure channels. My work combines sentence embeddings, unequal error protection, reinforcement learning and network simulation.
+My field is **semantic communication**: sending the meaning of a message rather than its exact bits. I combine sentence embeddings, unequal error protection, reinforcement learning and network simulation to keep that meaning intact over noisy, shared and insecure channels.
 
-## Projects
+## Featured: [NeuroIK](https://github.com/adnanarif99/neuroik-puma560)
 
-| Project | What it is |
-|---|---|
-| [NeuroIK](https://github.com/adnanarif99/neuroik-puma560) | Neural inverse kinematics for a PUMA 560, checked against closed-form and numerical solvers and run in ROS 2 and Gazebo |
-| [SemCom-RL](https://github.com/adnanarif99/semcom-rl-uep) | Original code for reinforcement-learned unequal error protection of semantic embeddings |
-| [Shapley prioritization](https://github.com/adnanarif99/shapley-semantic-communication) | Original code for Shapley-based channel allocation in semantic communication |
+A neural network that learns to move a six-joint PUMA 560 robot arm. On this path the network alone drifts by about 13 mm on average. Two steps of a numerical solver, started from its answer, bring that below 0.001 mm.
+
+<a href="https://github.com/adnanarif99/neuroik-puma560"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neuroik-dark.gif">
+  <img src="assets/neuroik-light.gif" width="100%" alt="Two robot arms tracing a figure-eight. The network alone drifts off the dashed path; the network plus solver stays on it.">
+</picture></a>
+
+Tested in Python, cross-checked in MATLAB, and run in ROS 2 and Gazebo.
+
+## Research code
+
+- **[SemCom-RL](https://github.com/adnanarif99/semcom-rl-uep)**: original code for reinforcement-learned unequal error protection of semantic embeddings (*Array*, 2026)
+- **[Shapley prioritization](https://github.com/adnanarif99/shapley-semantic-communication)**: original code for Shapley-based channel allocation in semantic communication (*IEEE Access*, 2025)
 
 Code for current work on bit-plane protection, security and ns-3 LTE simulation will be released as the papers are published.
 
