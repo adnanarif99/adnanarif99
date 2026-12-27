@@ -1,6 +1,8 @@
 # Adnan Arif
 
-PhD scholar in Computer Science and Engineering at DUIET, Dibrugarh University, India.
+**Assistant Professor**, Department of Engineering and Technology (AI), University of Science and Technology Meghalaya
+
+**PhD Scholar**, Department of Computer Science and Engineering, DUIET, Dibrugarh University
 
 I study **semantic communication**: sending the meaning of a message rather than its exact bits, and keeping that meaning intact over noisy, shared and insecure channels. My work combines sentence embeddings, unequal error protection, reinforcement learning and network simulation.
 
