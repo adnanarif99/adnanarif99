@@ -6,7 +6,7 @@
 **Assistant Professor**, Department of Engineering and Technology (AI), University of Science and Technology Meghalaya<br>
 **PhD Scholar**, Department of Computer Science and Engineering, DUIET, Dibrugarh University
 
-[LinkedIn](https://www.linkedin.com/in/adnan-arif-9475bb66)
+[Google Scholar](https://scholar.google.com/citations?user=IwFO42UAAAAJ) · [LinkedIn](https://www.linkedin.com/in/adnan-arif-9475bb66)
 
 My field is **semantic communication**: sending the meaning of a message rather than its exact bits. I combine sentence embeddings, unequal error protection, reinforcement learning and network simulation to keep that meaning intact over noisy, shared and insecure channels.
 
