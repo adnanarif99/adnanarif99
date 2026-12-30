@@ -22,12 +22,6 @@ I combine sentence embeddings, unequal error protection, reinforcement learning 
 
 **Current work:** bit-plane protection, security and ns-3 LTE simulation. The code will be released as the papers are published.
 
-## Publications
-
-1. M. T. Singh, A. Arif, R. K. Prasad, B. Choudhury, C. Kalita and S. M. S. Askari, "Optimizing Fairness and Spectral Efficiency With Shapley-Based User Prioritization in Semantic Communication," *IEEE Access*, vol. 13, 2025. [doi](https://doi.org/10.1109/ACCESS.2025.3558107)
-2. M. T. Singh and A. Arif, "Reinforcement-learned unequal error protection for quantized semantic embeddings," *Array*, vol. 29, 2026. [doi](https://doi.org/10.1016/j.array.2026.100727)
-3. M. T. Singh and A. Arif, "Cooperative game theory-based resource allocation in text-based semantic communication," in *Proc. ICACCP 2025*, Springer LNNS vol. 1760, 2026. [doi](https://doi.org/10.1007/978-3-032-13544-5_31)
-
 ## Robotics and AI
 
 **[NeuroIK](https://github.com/adnanarif99/neuroik-puma560)**, from my MTech, brings the same idea to a six-joint PUMA 560 robot arm. A neural network predicts the joint angles, and two steps of a numerical solver take the average error on this path from about 13 mm to below 0.001 mm.
@@ -40,6 +34,12 @@ I combine sentence embeddings, unequal error protection, reinforcement learning 
 </picture>
 
 Tested in Python, cross-checked in MATLAB, and run in ROS 2 and Gazebo.
+
+## Publications
+
+1. M. T. Singh, A. Arif, R. K. Prasad, B. Choudhury, C. Kalita and S. M. S. Askari, "Optimizing Fairness and Spectral Efficiency With Shapley-Based User Prioritization in Semantic Communication," *IEEE Access*, vol. 13, 2025. [doi](https://doi.org/10.1109/ACCESS.2025.3558107)
+2. M. T. Singh and A. Arif, "Reinforcement-learned unequal error protection for quantized semantic embeddings," *Array*, vol. 29, 2026. [doi](https://doi.org/10.1016/j.array.2026.100727)
+3. M. T. Singh and A. Arif, "Cooperative game theory-based resource allocation in text-based semantic communication," in *Proc. ICACCP 2025*, Springer LNNS vol. 1760, 2026. [doi](https://doi.org/10.1007/978-3-032-13544-5_31)
 
 ## Tools
 
