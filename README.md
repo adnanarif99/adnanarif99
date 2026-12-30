@@ -12,7 +12,7 @@ My field is **semantic communication**: sending the meaning of a message rather 
 
 ## Featured: [NeuroIK](https://github.com/adnanarif99/neuroik-puma560)
 
-A neural network that learns to move a six-joint PUMA 560 robot arm. On this path the network alone drifts by about 13 mm on average. Two steps of a numerical solver, started from its answer, bring that below 0.001 mm.
+A neural network that learns to move a six-joint PUMA 560 robot arm. Starting from the network's answer, two steps of a numerical solver take the average error on this path from about 13 mm to below 0.001 mm.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/neuroik-dark.png">
